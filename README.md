@@ -1,244 +1,48 @@
-###
+<h1 align="center">Hi, I'm Vivek Ghodadara</h1>
 
-<h1 align="center">Hi 👋, I'm Vivek Ghodadara</h1>
+<h3 align="center">Full-stack developer · Next.js, NestJS, PostgreSQL<br/>I build SaaS products, e-commerce platforms and AI features end to end.</h3>
 
-###
-
-<h3 align="center">Full-stack developer HTML | CSS | Javascript | React.js | Next.js | Node js.
-</h3>
-
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p>
-🔭 I’m currently working on HTML, CSS, Javascript, ReactJS, Next js, Nest js, NodeJS, Firebase, MongoDB, Algolia etc.
-<br>
-🌱 I’m currently learning NFT and Web 3 tech.
-<br>
-👨‍💻 All of my projects are available at <a href="https://github.com/mrghodadara?tab=repositories" target="_blank" rel="nofollow"> Git hub </a>
-<br>
-💬 Ask me about React, JavaScript, Node JS
-<br>
-📫 How to reach me vgghodadara2003@gmail.com | <a href="https://in.linkedin.com/in/vivek-ghodadara-361880272" rel="nofollow" target="_blank">LinkedIn</a>
-<br>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vivek-ghodadara-361880272/">LinkedIn</a> ·
+  <a href="https://www.upwork.com/freelancers/vivekg18">Upwork</a> ·
+  <a href="https://vivek.ghodadara.com">Portfolio</a> ·
+  <a href="mailto:vgghodadara2003@gmail.com">Email</a>
 </p>
 
-###
+---
 
-<h3 align="left">🛠 Language and tools</h3>
+### About me
 
-###
+I build the whole product: the app your customers use, the admin panel your team runs it from, the API underneath and the AI features on top.
 
-<div align="left">
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>
-<img width="12" />  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<img width="12" />
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<img width="12" />
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<img width="12" />
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="50" /></a>  
-<img width="12" />
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<img width="12" />
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<img width="12" />
-<a href="https://nestjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nestjs.svg" alt="NestJS" height="50" /></a>  
-<img width="12" />
-<a href="https://www.tailwindcss.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="Tailwind CSS" height="50" /></a>
-<img width="12" />  
-<a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="50" /></a>  
-<img width="12" />
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<img width="12" />
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>  
-<img width="12" />
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express.js" height="50" /></a> 
-<img width="12" /> 
-<a href="https://jquery.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jquery.png" alt="jQuery" height="50" /></a>  
-<img width="12" />
-<a href="https://nextjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nextjs.png" alt="NextJS" height="50" /></a>  
-<img width="12" />
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a> 
-<img width="12" /> 
-<a href="https://firebase.google.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/firebase.png" alt="Firebase" height="50" /></a>
-<img width="12" /> 
-</div>
+- 4+ years of full-stack experience; I lead a team of 10 developers at Pixeldart Software Services
+- I freelance on Upwork for clients in the US, UK, UAE, Germany and India
+- I work with SaaS founders, e-commerce brands, AI-product teams and agencies that need a dependable white-label developer
+- Open to freelance projects and full-time remote roles
 
-<!-- <div align="left">
-<a href="https://www.w3.org/html/" target="_blank">
-  <img
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-    alt="html5"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://www.w3schools.com/css/" target="_blank">
-  <img
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"
-    alt="css3"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://tailwindcss.com/" target="_blank">
-  <img
-    src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg"
-    alt="tailwind"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://getbootstrap.com" target="_blank">
-  <img
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg"
-    alt="bootstrap"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://sass-lang.com" target="_blank">
-  <img
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg"
-    alt="sass"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://materializecss.com/" target="_blank">
-  <img
-    src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg"
-    alt="materialize"
-    width="40"
-    height="40"
-  />
-</a>
-<a
-  href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
-  target="_blank"
->
-  <img
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-    alt="javascript"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://babeljs.io/" target="_blank">
-  <img
-    src="https://cdn.simpleicons.org/babel/black/white"
-    alt="babel"
-    width="40"
-    height="40"
-  />
-</a>
- <a href="https://reactjs.org/" target="_blank">
-  <img
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-    alt="react"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://redux.js.org" target="_blank">
-  <img
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg"
-    alt="redux"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://www.chartjs.org" target="_blank">
-  <img
-    src="https://www.chartjs.org/media/logo-title.svg"
-    alt="chartjs"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://nextjs.org/" target="_blank">
-  <img
-    src="https://cdn.simpleicons.org/next.js/black/white"
-    alt="nextjs"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://nodejs.org" target="_blank">
-  <img
-    src="https://cdn.simpleicons.org/node.js/c8366d/green"
-    alt="nodejs"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://expressjs.com" target="_blank">
-  <img
-    src="https://cdn.simpleicons.org/express/black/white"
-    alt="express"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://nestjs.com/" target="_blank">
-  <img
-    src="https://nestjs.com/logo-small.ede75a6b.svg"
-    alt="nest js"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://firebase.google.com/" target="_blank">
-  <img
-    src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg"
-    alt="firebase"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://www.mongodb.com/" target="_blank">
-  <img
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg"
-    alt="mongodb"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://postman.com" target="_blank">
-  <img
-    src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg"
-    alt="postman"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://www.docker.com/" target="_blank">
-  <img
-    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg"
-    alt="docker"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://www.figma.com/" target="_blank">
-  <img
-    src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg"
-    alt="figma"
-    width="40"
-    height="40"
-  />
-</a>
-<a href="https://heroku.com" target="_blank">
-  <img
-    src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg"
-    alt="heroku"
-    width="40"
-    height="40"
-  />
-</a>
-</div> -->
+### What I've built recently
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **Gopaala** | E-commerce platform for traditional village-made organic products (ghee, honey, spices, pickles): buyer storefront, admin panel and API | Next.js, NestJS, TypeORM, PostgreSQL, Turborepo |
+| **LinkedIn Lead Manager** *(in progress)* | SaaS for managing LinkedIn leads, campaigns and follow-ups, with role-based admin, refresh-token sessions and Google sign-in | NestJS, Next.js 16, React 19, PostgreSQL, Turborepo |
+
+Most client work lives in private repositories. Happy to walk through code on a call.
+
+### How I work
+
+- **Production-ready from day one:** TypeScript, tests, CI, and security basics like rate limiting and safe sessions
+- **Clear communication:** weekly progress updates across time zones
+- **Maintainable code:** clean structure and documented setup your next developer can pick up
+
+### Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nestjs,nodejs,ts,postgres,tailwind,mongodb,firebase,docker,git,vercel&perline=12" alt="Next.js, React, NestJS, Node.js, TypeScript, PostgreSQL, Tailwind CSS, MongoDB, Firebase, Docker, Git, Vercel" />
+</p>
+
+Also: TypeORM, Drizzle, shadcn/ui, React Query, Vercel AI SDK, Turborepo, Playwright
+
+---
+
+<p align="center"><b>Got something to build?</b> Message me on <a href="https://www.linkedin.com/in/vivek-ghodadara-361880272/">LinkedIn</a> or hire me on <a href="https://www.upwork.com/freelancers/vivekg18">Upwork</a>.</p>
